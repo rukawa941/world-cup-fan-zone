@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="World Cup Fan Zone is a responsive football-themed website featuring teams, tournament highlights, and a contact form." />
+  <meta name="keywords" content="World Cup, football, soccer, teams, fan zone, tournament" />
+  <meta name="author" content="Your Name" />
+  <title>World Cup Fan Zone | Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">World Cup <span>Fan Zone</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="teams.html">Teams</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <p class="badge">FIFA World Cup 2026 Fan Experience</p>
+          <h1>Feel the passion, pride, and power of world football.</h1>
+          <p class="lead">
+            Explore top teams, tournament energy, and football culture in one clean, responsive website.
+          </p>
+          <div class="hero-actions">
+            <a href="teams.html" class="btn btn-primary">Explore Teams</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card info-card">
+          <h2>Today's Match Energy</h2>
+          <p id="greeting">Loading greeting...</p>
+          <p id="liveDateTime">Loading date and time...</p>
+        </article>
+
+        <article class="card info-card">
+          <h2>Why fans love the World Cup</h2>
+          <ul class="list">
+            <li>Exciting matches and unforgettable moments</li>
+            <li>Strong national pride and global support</li>
+            <li>Legendary players and historic victories</li>
+            <li>One of the biggest sporting events in the world</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt-section">
+      <div class="container">
+        <h2 class="section-title">Featured Nations</h2>
+        <div class="grid-3">
+          <article class="card team-card">
+            <img src="images/brazil.jpg" alt="Brazil national football team" />
+            <h3>Brazil</h3>
+            <p>Five-time champions with creative and attacking football.</p>
+          </article>
+
+          <article class="card team-card">
+            <img src="images/france.jpg" alt="France national football team" />
+            <h3>France</h3>
+            <p>A modern powerhouse known for balance, speed, and talent.</p>
+          </article>
+
+          <article class="card team-card">
+            <img src="images/argentina.jpg" alt="Argentina national football team" />
+            <h3>Argentina</h3>
+            <p>Passionate fans and brilliant football tradition.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
